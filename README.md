@@ -14,3 +14,10 @@ To understand version control and repository management.
 - git commit
 - git log
 - git diff
+
+## What I Learned
+
+- Creating a local Git repository
+- Tracking files using Git
+- Committing changes
+- Maintaining version history
