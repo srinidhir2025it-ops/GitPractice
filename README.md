@@ -21,3 +21,16 @@ To understand version control and repository management.
 - Tracking files using Git
 - Committing changes
 - Maintaining version history
+
+## GitHub
+
+This project is hosted on GitHub.
+
+Git is used for local version control, while
+GitHub is used for remote repository management.
+
+## Conclusion
+
+I have successfully practised the basic Git
+commands and learned how to manage a project
+using Git and GitHub.
